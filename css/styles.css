@@ -33,6 +33,11 @@ nav a:hover {
     color: #D300B7;
 }
 
+nav.menu ul{
+ display: flex;
+ gap: 40px;
+}
+
 li {
     list-style: none;
 }
@@ -67,11 +72,20 @@ button.map:hover {
     background-color: #D300B7;
     color: white;
 }
+
+header.wrapper {
+    display: flex;
+}
  
 header {
     background-color: white;
     height: 20px;
-    position: relative;
+   /* position: relative;
     top: 0;
-    z-index: 1000;
+    z-index: 1000;*/
+}
+
+section.hero {
+    background-image: url(../images/hero.jpg);
+    background-repeat: no-repeat;
 }
